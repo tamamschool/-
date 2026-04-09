@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="موقع تعليمي عن العلم الأردني وأهميته التاريخية">
+    <title>موقع العلم الأردني - يوم العلم</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🇯🇴 العلم الأردني</h1>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#history" class="nav-link">قصة الراية</a></li>
+                <li><a href="#quiz" class="nav-link">المسابقة</a></li>
+                <li><a href="#about" class="nav-link">عنا</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="تبديل الوضع الداكن">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="animated-flag">
+                <img id="flagImage" src="flag.png" alt="العلم الأردني" class="flag-image">
+            </div>
+
+            <h2 class="hero-title">علمنا.. رمز فخرنا</h2>
+            <p class="hero-subtitle">تعال اكتشف معنا قصة العلم الأردني وأهميته التاريخية والثقافية</p>
+            <div class="hero-buttons">
+                <a href="#history" class="btn btn-primary">تعرف على القصة</a>
+                <a href="#quiz" class="btn btn-secondary">ابدأ المسابقة</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Info Section -->
+    <section class="quick-info">
+        <h3>لماذا يوم العلم الأردني مميز؟</h3>
+        <div class="info-cards">
+            <div class="info-card">
+                <h4>🏛️ التاريخ</h4>
+                <p>اعتُمد رسمياً في 16 نيسان 1928 كرمز لاستقلالنا وهويتنا الوطنية</p>
+            </div>
+            <div class="info-card">
+                <h4>💫 الرمزية</h4>
+                <p>كل لون وكل شكل في العلم له معنى عميق يعكس تاريخنا العريق</p>
+            </div>
+            <div class="info-card">
+                <h4>🌍 الوحدة</h4>
+                <p>يجمع العلم بين الألوان العربية الثلاث الأسود والأبيض والأخضر</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="history">
+        <h2>قصة الراية</h2>
+        
+        <!-- Timeline -->
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">1916</div>
+                <div class="timeline-content">
+                    <h4>الثورة العربية الكبرى</h4>
+                    <p>انطلاق الثورة العربية الكبرى ضد الحكم العثماني، واستخدام العلم الأول للثورة</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">1928</div>
+                <div class="timeline-content">
+                    <h4>الاعتماد الرسمي</h4>
+                    <p>اعتماد العلم الأردني الحالي بشكل رسمي في 16 نيسان 1928 بإمارة شرق الأردن</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">1950</div>
+                <div class="timeline-content">
+                    <h4>الاستقلال</h4>
+                    <p>استقلال المملكة وأصبح العلم رمزاً رسمياً للمملكة الأردنية الهاشمية</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Color Meanings -->
+        <h3>دلالات الألوان والرموز</h3>
+        <div class="colors-grid">
+            <div class="color-card">
+                <div class="color-box" style="background-color: #000000;"></div>
+                <h4>الأسود</h4>
+                <p><strong>الدولة العباسية</strong></p>
+                <p class="description">رمز القوة والسيادة، استمرت الدولة العباسية لأكثر من 500 سنة وكانت من أعظم الدول الإسلامية</p>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background-color: #FFFFFF; border: 2px solid #ddd;"></div>
+                <h4>الأبيض</h4>
+                <p><strong>الدولة الأموية</strong></p>
+                <p class="description">رمز النقاء والسلام، الدولة الأموية التي نشرت الإسلام في رقعة جغرافية واسعة</p>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background-color: #007A5E;"></div>
+                <h4>الأخضر</h4>
+                <p><strong>الدولة الفاطمية</strong></p>
+                <p class="description">رمز النمو والحياة، الدولة الفاطمية التي كانت مركزاً للعلم والحضارة الإسلامية</p>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background-color: #CE1126;"></div>
+                <h4>المثلث الأحمر</h4>
+                <p><strong>الأسرة الهاشمية</strong></p>
+                <p class="description">يجمع بين الألوان الثلاثة، يرمز للأسرة الهاشمية الحاكمة والوحدة العربية</p>
+            </div>
+        </div>
+
+        <!-- Star Meaning -->
+        <div class="star-section">
+            <h3>⭐ النجمة السباعية</h3>
+            <div class="star-info">
+                <div class="star-image-container">
+                    <img id="starImage" src="star.png" alt="النجمة السباعية" class="star-image">
+                </div>
+                
+                <div class="star-text">
+                    <p><strong>عدد الزوايا:</strong> 7 زوايا</p>
+                    <p><strong>الرمز الديني:</strong> ترمز إلى "السبع المثاني" (سورة الفاتحة في القرآن الكريم)</p>
+                    <p><strong>الرمز الوطني:</strong> تدل على وحدة الشعوب العربية السبعة</p>
+                    <p><strong>الموقع:</strong> تقع في منتصف المثلث الأحمر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz">
+        <h2>مسابقة العلم الأردني</h2>
+        <p class="quiz-intro">15 سؤالاً عن العلم الأردني - اختبر معلوماتك!</p>
+
+        <div class="quiz-container">
+            <!-- Before Quiz -->
+            <div id="quizStart" class="quiz-start">
+                <div class="start-content">
+                    <h3>هل أنت مستعد؟</h3>
+                    <p>ستجد 15 سؤالاً عن العلم الأردني</p>
+                    <p class="timer-info">⏱️ 20 ثانية لكل سؤال</p>
+                    <button class="btn btn-primary" onclick="startQuiz()">ابدأ الآن</button>
+                </div>
+            </div>
+
+            <!-- Quiz Progress -->
+            <div id="quizProgress" class="quiz-progress" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text">السؤال <span id="currentQuestion">1</span> من <span id="totalQuestions">15</span></p>
+            </div>
+
+            <!-- Quiz Question -->
+            <div id="quizQuestion" class="quiz-question" style="display: none;">
+                <div class="timer-container">
+                    <div class="timer" id="timer">20</div>
+                    <svg class="timer-circle" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" class="timer-bg"/>
+                        <circle cx="50" cy="50" r="45" class="timer-progress" id="timerProgress"/>
+                    </svg>
+                </div>
+
+                <h3 id="questionText">سؤال</h3>
+                <div class="options" id="optionsContainer">
+                    <!-- Options will be inserted here -->
+                </div>
+                
+                <!-- Feedback Message -->
+                <div id="feedbackMessage" class="feedback-message" style="display: none;">
+                    <p id="feedbackText"></p>
+                </div>
+                
+                <button class="btn btn-secondary" onclick="nextQuestion()" id="nextBtn" disabled>السؤال التالي</button>
+            </div>
+
+            <!-- Quiz Results -->
+            <div id="quizResults" class="quiz-results" style="display: none;">
+                <div class="results-content">
+                    <h3>انتهت المسابقة!</h3>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="finalScore">0</span>
+                            <span>/15</span>
+                        </div>
+                    </div>
+                    <p id="resultMessage" class="result-message"></p>
+                    <div class="results-details">
+                        <p id="resultDetails"></p>
+                    </div>
+                    <button class="btn btn-primary" onclick="location.reload()">ابدأ من جديد</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>فريق التطوير</h2>
+        <div class="about-content">
+            <p>هذا الموقع تم تطويره كمبادرة تعليمية لنشر الوعي حول أهمية العلم الأردني وتراثنا الثقافي.</p>
+            
+            <h3>المطورات</h3>
+            <div class="team">
+                <div class="team-member">
+                    <div class="member-avatar">👩‍💻</div>
+                    <h4>تمام جودت راتب الربضي</h4>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👩‍💻</div>
+                    <h4>ملاك فارس محمد الصمادي</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 موقع العلم الأردني | جميع الحقوق محفوظة</p>
+        <p>💚 بحب الأردن والعروبة</p>
+    </footer>
+
+    <!-- Audio Elements -->
+    <audio id="correctSound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBg==" type="audio/wav">
+    </audio>
+    <audio id="incorrectSound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBg==" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
